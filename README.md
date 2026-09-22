@@ -3,9 +3,6 @@
 
 ### About me
 
-Used to be based in Surabaya, Indonesia. <br>
-Now mostly in Bandung, Indonesia.
-
 I'm currently enrolled in Informatics Engineering @ Bandung Institute of Technology.
 
 Always working on being better at:
