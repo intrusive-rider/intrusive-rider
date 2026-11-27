@@ -1,5 +1,5 @@
 # Hi there, I'm Farish.
-> a.k.a. _intrusive-rider_.
+> a.k.a. `intrusive-rider`.
 
 ### About me
 
